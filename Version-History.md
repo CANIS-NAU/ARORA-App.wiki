@@ -30,7 +30,7 @@ Fixes:
 * Navigational bugs between Activities
 * Keyboard bug on Login page
 
-## Version 1.2
+## Version 1.3
 **Expected Release: 05/28/2021**
 
 New Features:
