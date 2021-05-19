@@ -1,4 +1,4 @@
-# Current Production Version: v1.2
+# Current Production Version: [v1.2](https://github.com/CANIS-NAU/ARORA-App/wiki/Version-History#version-12-1)
 
 # Version 1
 ## Version 1.1
