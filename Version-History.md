@@ -41,12 +41,11 @@ New Features:
 **Expected Release: 07/01/2021**
 
 New Features:
-* Running Activity
 * Superfly Activity
 
 Updates:
-* New navigation layout
-* Pollen booster in Butterfly Catching Activity
+* New navigation layout with support for themes (only Dawn theme implemented)
+* Pollen booster to get more time in Butterfly Catching Activity
 * Points of interest in Butterfly Catching Activity
 
 Fixes:
