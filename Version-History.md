@@ -38,7 +38,7 @@ New Features:
 
 # Version 2
 ## Version 2.1
-**Expected Release: 07/01/2021**
+**Expected Release: 07/31/2021**
 
 New Features:
 * Superfly Activity
